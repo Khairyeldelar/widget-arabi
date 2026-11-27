@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/card" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="14dp" android:background="@drawable/widget_background">
+<TextView android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="الوقت الآن" android:textColor="#C8F6AE" android:textSize="14sp"/>
+<TextClock android:id="@+id/clock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="hh:mm" android:format24Hour="HH:mm" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="34sp"/>
+<TextView android:id="@+id/value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="26sp" android:visibility="gone"/>
+<TextClock android:id="@+id/date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="EEEE، d MMMM" android:format24Hour="EEEE، d MMMM" android:textColor="#C8F6AE" android:textSize="12sp" android:gravity="center"/>
+</LinearLayout>
